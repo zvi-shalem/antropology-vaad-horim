@@ -4,30 +4,31 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>אנתרופולוגיה של השתקה — מועצת הורים, בית ספר ליד״ה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #0f0f1a;
-  --bg2: #1a1a2e;
-  --bg3: #16213e;
-  --text: #e0e0e0;
-  --text-dim: #8899aa;
-  --accent: #667eea;
-  --accent2: #764ba2;
-  --orange: #ff8800;
-  --red: #e74c3c;
-  --green: #2ecc71;
-  --blue: #3498db;
-  --purple: #9b59b6;
-  --teal: #1abc9c;
-  --yellow: #f39c12;
-  --border: #2a3a5a;
-  --quote-bg: #1e2a40;
+  --bg: #f8f8fb;
+  --bg2: #fff;
+  --bg3: #f0ebe4;
+  --text: #222;
+  --text-dim: #888;
+  --accent: #c0392b;
+  --accent2: #8e44ad;
+  --orange: #c0392b;
+  --red: #c0392b;
+  --green: #27ae60;
+  --blue: #2980b9;
+  --purple: #8e44ad;
+  --teal: #16a085;
+  --yellow: #e67e22;
+  --border: #e0e0e0;
+  --quote-bg: #faf8f5;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  font-family: 'Heebo', sans-serif;
   line-height: 1.7;
   font-size: 16px;
 }
@@ -37,9 +38,10 @@ a:hover { text-decoration: underline; }
 /* NAV */
 nav {
   position: sticky; top: 0; z-index: 100;
-  background: rgba(15,15,26,0.95);
+  background: rgba(255,255,255,0.97);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
   padding: 0;
 }
 .nav-inner {
@@ -65,26 +67,25 @@ nav {
 .hero {
   text-align: center;
   padding: 80px 20px 60px;
-  background: linear-gradient(135deg, var(--bg2) 0%, var(--bg3) 100%);
-  border-bottom: 1px solid var(--border);
+  background: linear-gradient(135deg, #1a1a3e 0%, #2a2050 40%, #3a1a3e 100%);
+  border-bottom: 3px solid var(--accent);
 }
 .hero h1 {
-  font-size: 2.4em;
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  font-size: clamp(28px,5vw,48px);
+  font-weight: 900;
+  color: #fff;
   margin-bottom: 16px;
 }
 .hero .subtitle {
-  font-size: 1.2em;
-  color: var(--text-dim);
+  font-size: clamp(14px,2.5vw,20px);
+  color: #ff6b35;
+  font-weight: 400;
   max-width: 700px;
   margin: 0 auto 30px;
 }
 .hero .meta {
   font-size: 0.9em;
-  color: var(--text-dim);
+  color: #ccc;
 }
 
 /* MAIN */
@@ -102,16 +103,19 @@ h2 {
   font-size: 1.8em;
   margin-bottom: 20px;
   color: var(--accent);
+  font-weight: 900;
 }
 h3 {
   font-size: 1.3em;
   margin: 30px 0 14px;
-  color: var(--orange);
+  color: #1a1a2e;
+  font-weight: 700;
 }
 h4 {
   font-size: 1.1em;
   margin: 20px 0 10px;
   color: var(--teal);
+  font-weight: 700;
 }
 p { margin-bottom: 14px; }
 
@@ -123,6 +127,7 @@ p { margin-bottom: 14px; }
   margin: 16px 0;
   border-radius: 0 8px 8px 0;
   font-size: 0.95em;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
 }
 .quote .speaker {
   color: var(--text-dim);
@@ -135,19 +140,23 @@ p { margin-bottom: 14px; }
 }
 .quote.attack {
   border-right-color: var(--red);
+  background: #fef5f5;
 }
 .quote.deferral {
   border-right-color: var(--yellow);
+  background: #fef9f0;
 }
 .quote.admin {
   border-right-color: var(--purple);
+  background: #f8f0fc;
 }
 .quote.ignore {
-  border-right-color: var(--text-dim);
+  border-right-color: #bbb;
+  background: #f5f5f5;
 }
 .quote.marcuse {
   border-right-color: var(--green);
-  background: #1a2e2a;
+  background: #f0faf5;
 }
 
 /* CATEGORY CARDS */
@@ -157,6 +166,7 @@ p { margin-bottom: 14px; }
   border-radius: 12px;
   padding: 24px;
   margin: 20px 0;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
 }
 .category-header {
   display: flex;
@@ -176,7 +186,8 @@ p { margin-bottom: 14px; }
 }
 .category-title {
   font-size: 1.2em;
-  color: var(--orange);
+  color: #1a1a2e;
+  font-weight: 700;
 }
 .category-count {
   background: var(--bg3);
@@ -200,10 +211,11 @@ p { margin-bottom: 14px; }
   border-radius: 10px;
   padding: 20px;
   text-align: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
 }
 .stat-num {
   font-size: 2.2em;
-  font-weight: bold;
+  font-weight: 900;
   color: var(--accent);
 }
 .stat-label {
@@ -223,7 +235,7 @@ p { margin-bottom: 14px; }
   right: 8px;
   top: 0; bottom: 0;
   width: 2px;
-  background: var(--border);
+  background: #ddd;
 }
 .timeline-item {
   position: relative;
@@ -241,7 +253,7 @@ p { margin-bottom: 14px; }
   border: 2px solid var(--bg);
 }
 .timeline-item.escalation::before {
-  background: var(--red);
+  background: #e74c3c;
 }
 .timeline-date {
   color: var(--text-dim);
@@ -250,8 +262,8 @@ p { margin-bottom: 14px; }
 
 /* MARCUSE BOX */
 .marcuse-box {
-  background: linear-gradient(135deg, #1a2e2a 0%, #1e2a40 100%);
-  border: 1px solid #2a5a4a;
+  background: #f0faf5;
+  border: 1px solid #c8e6d8;
   border-radius: 12px;
   padding: 24px;
   margin: 24px 0;
@@ -283,9 +295,10 @@ p { margin-bottom: 14px; }
   text-align: center;
   min-width: 180px;
   position: relative;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
 }
 .loop-step .step-title {
-  color: var(--orange);
+  color: var(--accent);
   font-weight: bold;
   margin-bottom: 6px;
 }
@@ -293,7 +306,7 @@ p { margin-bottom: 14px; }
   display: flex;
   align-items: center;
   font-size: 1.6em;
-  color: var(--text-dim);
+  color: #ccc;
   padding: 0 6px;
 }
 
@@ -301,9 +314,10 @@ p { margin-bottom: 14px; }
 footer {
   text-align: center;
   padding: 40px 20px;
-  color: var(--text-dim);
+  color: #aaa;
   font-size: 0.85em;
   border-top: 1px solid var(--border);
+  background: #fff;
 }
 
 /* RESPONSIVE */
@@ -950,7 +964,7 @@ footer {
     <p>הקבוצה ננעלת</p>
   </div>
   <div class="loop-arrow">→</div>
-  <div class="loop-step" style="border-color: var(--red);">
+  <div class="loop-step" style="border-color: #c0392b;">
     <div class="step-title">1. חזרה להתחלה</div>
     <p>הנושא "מוצה" — ולא נענה</p>
   </div>
@@ -970,7 +984,7 @@ footer {
 השאלה שהעלה ההורה הייתה ספציפית ופשוטה:
 </p>
 
-<div class="quote" style="border-right-color: var(--blue); font-size: 1.1em;">
+<div class="quote" style="border-right-color: #2980b9; font-size: 1.1em; background: #f0f5fa;">
   <div class="hebrew">"האם יועצת בית הספר מכירה בחובת דיווח להורים במקרה של דיספוריה מגדרית?"</div>
 </div>
 
